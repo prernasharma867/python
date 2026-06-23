@@ -1,0 +1,6 @@
+phy = int(input("enter the marks of the student "))
+chem = int(input("enter thr mmarks of the chem"))
+maths = int(input("enter the marks of the maths"))
+dict = ()
+dict.update(phy)
+dict.update(chem)
